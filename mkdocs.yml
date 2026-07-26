@@ -1,0 +1,8 @@
+site_name: backstage-generated-inventory-api
+site_description: Test FastAPI service generated from the upgraded Backstage template.
+
+nav:
+  - Overview: docs/index.md
+
+plugins:
+  - techdocs-core
